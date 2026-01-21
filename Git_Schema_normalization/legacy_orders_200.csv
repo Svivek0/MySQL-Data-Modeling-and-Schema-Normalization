@@ -1,0 +1,201 @@
+order_id,order_date,customer_id,customer_name,customer_email,customer_phone,customer_address,product_id,product_name,product_category,product_price,quantity,total_amount
+1001,2026-01-10,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,206,Notebook,Stationery,50,3,150
+1002,2026-01-21,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,205,Headphones,Electronics,2000,2,4000
+1003,2026-01-10,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,202,Mouse,Electronics,500,3,1500
+1004,2026-01-09,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,209,Keyboard,Electronics,1500,5,7500
+1005,2026-01-01,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,204,Table,Furniture,7000,3,21000
+1006,2026-01-24,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,210,Cupboard,Furniture,15000,5,75000
+1007,2026-01-25,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,204,Table,Furniture,7000,3,21000
+1008,2026-01-25,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,201,Laptop,Electronics,55000,3,165000
+1009,2026-01-29,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,203,Chair,Furniture,3500,2,7000
+1010,2026-01-17,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,207,Pen,Stationery,10,4,40
+1011,2026-01-10,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,206,Notebook,Stationery,50,1,50
+1012,2026-01-31,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,202,Mouse,Electronics,500,1,500
+1013,2026-01-19,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,203,Chair,Furniture,3500,2,7000
+1014,2026-01-07,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,204,Table,Furniture,7000,1,7000
+1015,2026-01-12,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,203,Chair,Furniture,3500,4,14000
+1016,2026-01-25,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,203,Chair,Furniture,3500,3,10500
+1017,2026-01-19,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,209,Keyboard,Electronics,1500,2,3000
+1018,2026-01-28,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,209,Keyboard,Electronics,1500,5,7500
+1019,2026-01-29,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,209,Keyboard,Electronics,1500,5,7500
+1020,2026-01-31,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,202,Mouse,Electronics,500,1,500
+1021,2026-01-16,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,210,Cupboard,Furniture,15000,5,75000
+1022,2026-01-13,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,208,Monitor,Electronics,12000,4,48000
+1023,2026-01-25,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,206,Notebook,Stationery,50,1,50
+1024,2026-01-01,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,207,Pen,Stationery,10,1,10
+1025,2026-01-30,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,208,Monitor,Electronics,12000,4,48000
+1026,2026-01-31,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,202,Mouse,Electronics,500,5,2500
+1027,2026-01-15,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,207,Pen,Stationery,10,2,20
+1028,2026-01-04,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,210,Cupboard,Furniture,15000,3,45000
+1029,2026-01-05,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,204,Table,Furniture,7000,2,14000
+1030,2026-01-20,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,210,Cupboard,Furniture,15000,4,60000
+1031,2026-01-03,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,207,Pen,Stationery,10,4,40
+1032,2026-01-22,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,202,Mouse,Electronics,500,3,1500
+1033,2026-01-03,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,210,Cupboard,Furniture,15000,4,60000
+1034,2026-01-08,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,209,Keyboard,Electronics,1500,4,6000
+1035,2026-01-09,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,202,Mouse,Electronics,500,2,1000
+1036,2026-01-03,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,202,Mouse,Electronics,500,4,2000
+1037,2026-01-03,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,210,Cupboard,Furniture,15000,5,75000
+1038,2026-01-11,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,209,Keyboard,Electronics,1500,4,6000
+1039,2026-01-30,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,202,Mouse,Electronics,500,3,1500
+1040,2026-01-08,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,207,Pen,Stationery,10,3,30
+1041,2026-01-17,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,209,Keyboard,Electronics,1500,5,7500
+1042,2026-01-24,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,209,Keyboard,Electronics,1500,2,3000
+1043,2026-01-06,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,208,Monitor,Electronics,12000,1,12000
+1044,2026-01-29,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,205,Headphones,Electronics,2000,2,4000
+1045,2026-01-24,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,207,Pen,Stationery,10,5,50
+1046,2026-01-26,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,204,Table,Furniture,7000,1,7000
+1047,2026-01-09,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,201,Laptop,Electronics,55000,3,165000
+1048,2026-01-28,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,201,Laptop,Electronics,55000,2,110000
+1049,2026-01-15,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,207,Pen,Stationery,10,2,20
+1050,2026-01-24,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,206,Notebook,Stationery,50,3,150
+1051,2026-01-29,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,210,Cupboard,Furniture,15000,4,60000
+1052,2026-01-17,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,203,Chair,Furniture,3500,4,14000
+1053,2026-01-04,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,208,Monitor,Electronics,12000,1,12000
+1054,2026-01-05,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,202,Mouse,Electronics,500,4,2000
+1055,2026-01-19,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,209,Keyboard,Electronics,1500,3,4500
+1056,2026-01-15,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,205,Headphones,Electronics,2000,4,8000
+1057,2026-01-27,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,205,Headphones,Electronics,2000,2,4000
+1058,2026-01-12,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,202,Mouse,Electronics,500,5,2500
+1059,2026-01-08,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,207,Pen,Stationery,10,1,10
+1060,2026-01-25,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,202,Mouse,Electronics,500,2,1000
+1061,2026-01-10,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,205,Headphones,Electronics,2000,3,6000
+1062,2026-01-26,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,204,Table,Furniture,7000,5,35000
+1063,2026-01-13,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,203,Chair,Furniture,3500,5,17500
+1064,2026-01-03,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,209,Keyboard,Electronics,1500,3,4500
+1065,2026-01-15,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,207,Pen,Stationery,10,5,50
+1066,2026-01-06,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,209,Keyboard,Electronics,1500,3,4500
+1067,2026-01-19,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,201,Laptop,Electronics,55000,5,275000
+1068,2026-01-29,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,208,Monitor,Electronics,12000,4,48000
+1069,2026-01-11,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,206,Notebook,Stationery,50,5,250
+1070,2026-01-02,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,205,Headphones,Electronics,2000,4,8000
+1071,2026-01-06,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,206,Notebook,Stationery,50,3,150
+1072,2026-01-29,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,202,Mouse,Electronics,500,1,500
+1073,2026-01-08,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,204,Table,Furniture,7000,3,21000
+1074,2026-01-13,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,206,Notebook,Stationery,50,2,100
+1075,2026-01-12,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,210,Cupboard,Furniture,15000,3,45000
+1076,2026-01-28,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,207,Pen,Stationery,10,1,10
+1077,2026-01-16,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,210,Cupboard,Furniture,15000,1,15000
+1078,2026-01-18,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,207,Pen,Stationery,10,4,40
+1079,2026-01-12,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,201,Laptop,Electronics,55000,3,165000
+1080,2026-01-12,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,210,Cupboard,Furniture,15000,2,30000
+1081,2026-01-20,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,203,Chair,Furniture,3500,2,7000
+1082,2026-01-15,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,210,Cupboard,Furniture,15000,1,15000
+1083,2026-01-31,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,201,Laptop,Electronics,55000,2,110000
+1084,2026-01-10,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,202,Mouse,Electronics,500,3,1500
+1085,2026-01-13,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,210,Cupboard,Furniture,15000,5,75000
+1086,2026-01-30,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,204,Table,Furniture,7000,1,7000
+1087,2026-01-21,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,201,Laptop,Electronics,55000,2,110000
+1088,2026-01-24,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,202,Mouse,Electronics,500,2,1000
+1089,2026-01-13,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,206,Notebook,Stationery,50,3,150
+1090,2026-01-23,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,202,Mouse,Electronics,500,3,1500
+1091,2026-01-28,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,210,Cupboard,Furniture,15000,5,75000
+1092,2026-01-05,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,202,Mouse,Electronics,500,3,1500
+1093,2026-01-05,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,210,Cupboard,Furniture,15000,5,75000
+1094,2026-01-15,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,206,Notebook,Stationery,50,2,100
+1095,2026-01-22,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,208,Monitor,Electronics,12000,2,24000
+1096,2026-01-08,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,207,Pen,Stationery,10,4,40
+1097,2026-01-31,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,209,Keyboard,Electronics,1500,2,3000
+1098,2026-01-19,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,209,Keyboard,Electronics,1500,5,7500
+1099,2026-01-02,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,208,Monitor,Electronics,12000,3,36000
+1100,2026-01-09,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,207,Pen,Stationery,10,1,10
+1101,2026-01-08,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,203,Chair,Furniture,3500,3,10500
+1102,2026-01-17,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,203,Chair,Furniture,3500,2,7000
+1103,2026-01-05,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,205,Headphones,Electronics,2000,1,2000
+1104,2026-01-25,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,203,Chair,Furniture,3500,5,17500
+1105,2026-01-30,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,204,Table,Furniture,7000,4,28000
+1106,2026-01-04,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,209,Keyboard,Electronics,1500,1,1500
+1107,2026-01-13,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,201,Laptop,Electronics,55000,1,55000
+1108,2026-01-17,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,207,Pen,Stationery,10,4,40
+1109,2026-01-23,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,205,Headphones,Electronics,2000,5,10000
+1110,2026-01-20,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,204,Table,Furniture,7000,4,28000
+1111,2026-01-04,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,210,Cupboard,Furniture,15000,3,45000
+1112,2026-01-26,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,205,Headphones,Electronics,2000,2,4000
+1113,2026-01-25,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,202,Mouse,Electronics,500,5,2500
+1114,2026-01-07,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,210,Cupboard,Furniture,15000,1,15000
+1115,2026-01-08,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,208,Monitor,Electronics,12000,3,36000
+1116,2026-01-03,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,204,Table,Furniture,7000,1,7000
+1117,2026-01-17,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,210,Cupboard,Furniture,15000,4,60000
+1118,2026-01-10,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,202,Mouse,Electronics,500,3,1500
+1119,2026-01-03,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,207,Pen,Stationery,10,4,40
+1120,2026-01-18,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,203,Chair,Furniture,3500,1,3500
+1121,2026-01-29,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,210,Cupboard,Furniture,15000,3,45000
+1122,2026-01-07,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,206,Notebook,Stationery,50,2,100
+1123,2026-01-07,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,209,Keyboard,Electronics,1500,1,1500
+1124,2026-01-01,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,204,Table,Furniture,7000,3,21000
+1125,2026-01-20,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,202,Mouse,Electronics,500,4,2000
+1126,2026-01-15,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,203,Chair,Furniture,3500,4,14000
+1127,2026-01-30,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,202,Mouse,Electronics,500,3,1500
+1128,2026-01-01,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,205,Headphones,Electronics,2000,4,8000
+1129,2026-01-12,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,209,Keyboard,Electronics,1500,1,1500
+1130,2026-01-25,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,202,Mouse,Electronics,500,3,1500
+1131,2026-01-10,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,207,Pen,Stationery,10,4,40
+1132,2026-01-22,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,204,Table,Furniture,7000,3,21000
+1133,2026-01-12,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,210,Cupboard,Furniture,15000,4,60000
+1134,2026-01-19,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,210,Cupboard,Furniture,15000,3,45000
+1135,2026-01-26,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,202,Mouse,Electronics,500,2,1000
+1136,2026-01-23,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,206,Notebook,Stationery,50,3,150
+1137,2026-01-27,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,204,Table,Furniture,7000,1,7000
+1138,2026-01-23,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,201,Laptop,Electronics,55000,5,275000
+1139,2026-01-29,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,201,Laptop,Electronics,55000,3,165000
+1140,2026-01-03,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,207,Pen,Stationery,10,5,50
+1141,2026-01-22,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,208,Monitor,Electronics,12000,3,36000
+1142,2026-01-21,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,202,Mouse,Electronics,500,2,1000
+1143,2026-01-23,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,201,Laptop,Electronics,55000,4,220000
+1144,2026-01-27,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,210,Cupboard,Furniture,15000,1,15000
+1145,2026-01-24,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,208,Monitor,Electronics,12000,2,24000
+1146,2026-01-29,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,208,Monitor,Electronics,12000,3,36000
+1147,2026-01-01,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,204,Table,Furniture,7000,4,28000
+1148,2026-01-09,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,202,Mouse,Electronics,500,3,1500
+1149,2026-01-09,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,210,Cupboard,Furniture,15000,3,45000
+1150,2026-01-08,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,207,Pen,Stationery,10,5,50
+1151,2026-01-18,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,208,Monitor,Electronics,12000,5,60000
+1152,2026-01-21,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,203,Chair,Furniture,3500,5,17500
+1153,2026-01-27,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,204,Table,Furniture,7000,5,35000
+1154,2026-01-25,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,206,Notebook,Stationery,50,5,250
+1155,2026-01-22,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,202,Mouse,Electronics,500,5,2500
+1156,2026-01-11,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,208,Monitor,Electronics,12000,1,12000
+1157,2026-01-30,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,206,Notebook,Stationery,50,1,50
+1158,2026-01-17,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,205,Headphones,Electronics,2000,5,10000
+1159,2026-01-11,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,204,Table,Furniture,7000,4,28000
+1160,2026-01-13,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,207,Pen,Stationery,10,5,50
+1161,2026-01-29,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,210,Cupboard,Furniture,15000,5,75000
+1162,2026-01-28,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,208,Monitor,Electronics,12000,3,36000
+1163,2026-01-10,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,201,Laptop,Electronics,55000,4,220000
+1164,2026-01-02,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,202,Mouse,Electronics,500,2,1000
+1165,2026-01-28,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,209,Keyboard,Electronics,1500,3,4500
+1166,2026-01-08,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,207,Pen,Stationery,10,2,20
+1167,2026-01-14,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,203,Chair,Furniture,3500,5,17500
+1168,2026-01-17,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,204,Table,Furniture,7000,2,14000
+1169,2026-01-29,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,210,Cupboard,Furniture,15000,4,60000
+1170,2026-01-16,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,209,Keyboard,Electronics,1500,4,6000
+1171,2026-01-11,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,203,Chair,Furniture,3500,1,3500
+1172,2026-01-28,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,202,Mouse,Electronics,500,5,2500
+1173,2026-01-07,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,204,Table,Furniture,7000,3,21000
+1174,2026-01-16,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,201,Laptop,Electronics,55000,5,275000
+1175,2026-01-29,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,201,Laptop,Electronics,55000,2,110000
+1176,2026-01-19,2,Priya Verma,priya@gmail.com,9123456780,Ranchi Jharkhand,209,Keyboard,Electronics,1500,3,4500
+1177,2026-01-21,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,208,Monitor,Electronics,12000,2,24000
+1178,2026-01-31,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,210,Cupboard,Furniture,15000,2,30000
+1179,2026-01-12,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,203,Chair,Furniture,3500,4,14000
+1180,2026-01-19,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,206,Notebook,Stationery,50,2,100
+1181,2026-01-11,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,203,Chair,Furniture,3500,2,7000
+1182,2026-01-08,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,208,Monitor,Electronics,12000,3,36000
+1183,2026-01-07,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,201,Laptop,Electronics,55000,3,165000
+1184,2026-01-09,8,Pooja Jain,pooja@gmail.com,9223344556,Jaipur,201,Laptop,Electronics,55000,1,55000
+1185,2026-01-25,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,201,Laptop,Electronics,55000,3,165000
+1186,2026-01-10,6,Anjali Gupta,anjali@gmail.com,9001122334,Kolkata,205,Headphones,Electronics,2000,5,10000
+1187,2026-01-31,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,202,Mouse,Electronics,500,1,500
+1188,2026-01-07,10,Kiran Patel,kiran@gmail.com,9445566778,Ahmedabad,202,Mouse,Electronics,500,5,2500
+1189,2026-01-12,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,210,Cupboard,Furniture,15000,3,45000
+1190,2026-01-24,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,205,Headphones,Electronics,2000,1,2000
+1191,2026-01-14,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,207,Pen,Stationery,10,3,30
+1192,2026-01-06,5,Suresh Yadav,suresh@gmail.com,9911223344,Muzaffarpur Bihar,208,Monitor,Electronics,12000,3,36000
+1193,2026-01-26,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,203,Chair,Furniture,3500,2,7000
+1194,2026-01-23,1,Rahul Sharma,rahul@gmail.com,9876543210,Patna Bihar,203,Chair,Furniture,3500,3,10500
+1195,2026-01-09,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,202,Mouse,Electronics,500,4,2000
+1196,2026-01-30,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,201,Laptop,Electronics,55000,2,110000
+1197,2026-01-30,3,Amit Kumar,amit@gmail.com,9001234567,Delhi,204,Table,Furniture,7000,5,35000
+1198,2026-01-08,4,Neha Singh,neha@gmail.com,8899001122,Gaya Bihar,202,Mouse,Electronics,500,5,2500
+1199,2026-01-13,7,Rohit Mehta,rohit@gmail.com,9112233445,Mumbai,202,Mouse,Electronics,500,3,1500
+1200,2026-01-13,9,Vikas Pandey,vikas@gmail.com,9334455667,Lucknow,206,Notebook,Stationery,50,1,50
